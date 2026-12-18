@@ -30,30 +30,55 @@ class MikaHome extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
+      backgroundColor: const Color(0xFFF9F3FF),
       appBar: AppBar(
-        title: const Text('Mika-Chan 💜'),
+        title: const Text(
+          'Mika-Chan 💜',
+          style: TextStyle(fontWeight: FontWeight.bold),
+        ),
         centerTitle: true,
+        backgroundColor: Colors.purple.shade100,
       ),
       body: Center(
-        child: Column(
-          mainAxisAlignment: MainAxisAlignment.center,
-          children: const [
-            Icon(
-              Icons.favorite,
-              size: 80,
-              color: Colors.purple,
-            ),
-            SizedBox(height: 20),
-            Text(
-              'Hai! Aku Mika 💜',
-              style: TextStyle(
-                fontSize: 26,
-                fontWeight: FontWeight.bold,
+        child: Padding(
+          padding: const EdgeInsets.all(24),
+          child: Column(
+            mainAxisAlignment: MainAxisAlignment.center,
+            children: [
+              const CircleAvatar(
+                radius: 65,
+                backgroundColor: Color(0xFFE1BEE7),
+                child: Icon(
+                  Icons.favorite,
+                  size: 75,
+                  color: Colors.purple,
+                ),
               ),
-            ),
-            SizedBox(height: 10),
-            Text('Hmph! Akhirnya kamu datang juga~'),
-          ],
+              const SizedBox(height: 25),
+              const Text(
+                'Hai! Aku Mika 💜',
+                style: TextStyle(
+                  fontSize: 28,
+                  fontWeight: FontWeight.bold,
+                  color: Colors.purple,
+                ),
+              ),
+              const SizedBox(height: 12),
+              const Text(
+                'Hmph! Akhirnya kamu datang juga~',
+                textAlign: TextAlign.center,
+                style: TextStyle(fontSize: 16),
+              ),
+              const SizedBox(height: 30),
+              const Text(
+                'Mika-Chan siap menemanimu!',
+                style: TextStyle(
+                  fontSize: 14,
+                  color: Colors.black54,
+                ),
+              ),
+            ],
+          ),
         ),
       ),
     );
